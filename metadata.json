@@ -1,0 +1,6 @@
+{
+  "name": "SM Eye Hospital and Retina Centre",
+  "description": "Comprehensive eye examinations, retina, cataract, cornea, and glaucoma care at SM Eye Hospital and Retina Centre in Magadh Colony, Gaya, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
